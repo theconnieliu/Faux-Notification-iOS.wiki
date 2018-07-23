@@ -22,7 +22,7 @@ A user opens the app and sees a screen with the options of creating a type of no
 - Apple Developer Program Membership
 - Apple Push Notification service
 - Push Notifications
-Resources:
+- Resources:
 - [https://www.adobe.com/devnet/digitalpublishingsuite/articles/customizing-push-notifications-ios.html](https://www.adobe.com/devnet/digitalpublishingsuite/articles/customizing-push-notifications-ios.html)
 - [https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251](https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251)
 - [https://medium.com/flawless-app-stories/ios-remote-push-notifications-in-a-nutshell-d05f5ccac252](https://medium.com/flawless-app-stories/ios-remote-push-notifications-in-a-nutshell-d05f5ccac252)
