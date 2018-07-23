@@ -1,5 +1,6 @@
 # Faux Notification
-App enabling the creation of push notifications sent to a user's phone. Notifications can be customized and queued.
+App enabling the creation of push notifications sent to a user's phone. Notifications can be customized and queued. 
+<p>Edit: Notifications are only iMessages.
 
 ## Audience
 Teenagers and adults that care about the implications of receiving many notifications. They may want to alter other people's perceptions of their social lives and popularity.
