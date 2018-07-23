@@ -15,7 +15,7 @@ A user opens the app and sees a screen with the options of creating a type of no
 - TableView of queued notifications
 
 ## Controllers
-- Controller for notification
+- Controller for creation of notification
 - Controller for list of queued notifications
 
 ## Other
