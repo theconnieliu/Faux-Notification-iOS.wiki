@@ -11,17 +11,17 @@ A user opens the app and sees a screen with the options of creating a type of no
 ## Models
 
 ## Views
-Creation of notification page
-TableView of queued notifications
+[Creation of notification page]
+[TableView of queued notifications]
 
 ## Controllers
-Controller for notification
-Controller for list of queued notifications
+[Controller for notification]
+[Controller for list of queued notifications]
 
 ## Other
-Apple Developer Program Membership
-Apple Push Notification service
-Push Notifications
+[Apple Developer Program Membership]
+[Apple Push Notification service]
+[Push Notifications]
 Resources:
 [https://www.adobe.com/devnet/digitalpublishingsuite/articles/customizing-push-notifications-ios.html](https://www.adobe.com/devnet/digitalpublishingsuite/articles/customizing-push-notifications-ios.html)
 [https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251](https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251)
