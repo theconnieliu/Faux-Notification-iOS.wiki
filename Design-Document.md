@@ -17,6 +17,7 @@ A user opens the app and sees a screen with the options of creating a type of no
 - Creation of notification page
 - TableView of queued notifications
 
+
 <p>Edit: 
 - Creation of iMessage
 - TableView of queued iMessages
